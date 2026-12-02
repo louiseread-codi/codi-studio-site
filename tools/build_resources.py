@@ -231,7 +231,8 @@ def article_page(a, template):
     head = template[:head_end]
     old_title = re.search(r'<title>(.*?)</title>', head).group(1)
     old_desc = re.search(r'<meta name="description" content="(.*?)">', head).group(1)
-    page_title = f'{title} | codi studio'
+    # seo_title (front matter) = the approved meta title; else the article title + brand
+    page_title = a.get('seo_title') or f'{title} | codi studio'
     head = head.replace(f'<title>{old_title}</title>', f'<title>{esc(page_title)}</title>')
     head = head.replace(f'content="{old_title}"', f'content="{esc(page_title)}"')
     head = head.replace(old_desc, esc(desc))
