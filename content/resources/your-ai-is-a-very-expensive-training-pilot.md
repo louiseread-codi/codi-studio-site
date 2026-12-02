@@ -1,4 +1,5 @@
 ---
+seo_title: Your AI is a very expensive training pilot | codi studio
 title: Your AI is a very expensive training pilot. Here's how to get it onto your P&L
 slug: your-ai-is-a-very-expensive-training-pilot
 topic: Strategy
@@ -7,7 +8,7 @@ order: 3
 card_title: Your AI is a very expensive training pilot
 author: Louise Read, founder, codi studio
 excerpt: Only 37% of companies report any profit impact from AI. Why AI has become a cost centre, and how to get it onto your P&L in 2027.
-description: Why AI has become a cost centre for most businesses, why handing it to employees does not work, and five steps to get AI onto your P&L in 2027.
+description: Most businesses are paying for AI with nothing to show on the P&L. Why handing AI to employees doesn't work, and five steps to make it pay in 2027.
 image_file: /images/resources/your-ai-is-a-very-expensive-training-pilot.png
 image_kind: number
 image_background: indigo

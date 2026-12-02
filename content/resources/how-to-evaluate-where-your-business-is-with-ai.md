@@ -1,4 +1,5 @@
 ---
+seo_title: How to evaluate where your business is with AI | codi studio
 title: How to evaluate where your business is with AI: the codi studio AI evaluation guide
 slug: how-to-evaluate-where-your-business-is-with-ai
 topic: AI how-to
@@ -7,7 +8,7 @@ order: 2
 card_title: How to evaluate where your business is with AI
 author: Louise Read, founder, codi studio
 excerpt: The four levels we use to evaluate AI in a business, what each looks like, and how to tell where yours really sits.
-description: The codi studio AI evaluation guide: four levels of AI in business, what each looks like, how to advance, and where to aim by the end of 2027.
+description: Where is your business with AI? Use the four levels of AI in business to see where you are today, what the next level looks like and where to aim by 2027.
 image_file: /images/resources/how-to-evaluate-where-your-business-is-with-ai.png
 image_kind: hook
 image_background: solid
