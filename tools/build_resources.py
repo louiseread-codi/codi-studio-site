@@ -202,15 +202,16 @@ def nice_date(d):
 
 def card(a, heading='h2'):
     colour, tag_ink = TOPICS[a['topic']]
-    url = f'/resources/{a["slug"]}'
+    url = a.get('link') or f'/resources/{a["slug"]}'
     t = esc(a['card_title'])
+    cta = esc(a.get('cta') or 'Read now')
     return (f'<article class="blog-card" data-topic="{esc(a["topic"])}">\n{blog_image(a)}\n'
             f'<div class="blog-card-body">\n'
             f'<div class="blog-meta"><span class="blog-tag" style="background: {colour}; color: {tag_ink}">{esc(a["topic"])}</span>'
             f'<span>{nice_date(a["date"])}</span></div>\n'
             f'<{heading} class="blog-title"><a href="{url}">{t}</a></{heading}>\n'
             f'<p class="blog-excerpt">{esc(a["excerpt"])}</p>\n'
-            f'<a href="{url}" class="blog-read" aria-label="Read {t}">Read now →</a>\n</div>\n</article>')
+            f'<a href="{url}" class="blog-read" aria-label="{cta}: {t}">{cta} →</a>\n</div>\n</article>')
 
 
 def replace_between(s, start, end, new):
@@ -251,7 +252,8 @@ def article_page(a, template):
     head = template[:head_end]
     old_title = re.search(r'<title>(.*?)</title>', head).group(1)
     old_desc = re.search(r'<meta name="description" content="(.*?)">', head).group(1)
-    page_title = f'{title} | codi studio'
+    # seo_title (front matter) = the approved meta title; else the article title + brand
+    page_title = a.get('seo_title') or f'{title} | codi studio'
     head = head.replace(f'<title>{old_title}</title>', f'<title>{esc(page_title)}</title>')
     head = head.replace(f'content="{old_title}"', f'content="{esc(page_title)}"')
     head = head.replace(old_desc, esc(desc))
@@ -308,7 +310,7 @@ def article_page(a, template):
 </article>
 </main>
 '''
-    return (head + ld + '<!-- /seo -->\n</head>\n<body>\n<div style="background:#12032E;color:#fff;font-family:\'Poppins\',sans-serif;min-height:100vh">\n\n'
+    return (head + ld + '<!-- /seo -->\n<script src="/consent.js" defer></script>\n<script src="/booking.js" defer></script>\n</head>\n<body>\n<div style="background:#12032E;color:#fff;font-family:\'Poppins\',sans-serif;min-height:100vh">\n\n'
             + header + '\n' + hero + close + footer + '\n</div>\n' + scripts + '\n</body>\n</html>\n')
 
 
@@ -335,6 +337,8 @@ def main():
                 import render_image
                 render_image.render(a, png)
             a['image_file'] = f'/images/resources/{a["slug"]}.png'
+        if a.get('link'):  # card only: links to its own page elsewhere on the site (e.g. a gated guide)
+            continue
         open(os.path.join(out_dir, a['slug'] + '.html'), 'w', encoding='utf-8').write(article_page(a, template))
         live.add(a['slug'] + '.html')
     for f in os.listdir(out_dir):  # remove pages whose article was deleted or set to draft
@@ -356,7 +360,7 @@ def main():
          'description': re.search(r'<meta name="description" content="(.*?)">', s).group(1),
          'isPartOf': {'@id': f'{BASE}/#website'}, 'publisher': {'@id': f'{BASE}/#org'},
          'mainEntity': {'@type': 'ItemList', 'itemListElement': [
-             {'@type': 'ListItem', 'position': i + 1, 'url': f'{BASE}/resources/{a["slug"]}', 'name': a['title']}
+             {'@type': 'ListItem', 'position': i + 1, 'url': BASE + (a.get('link') or f'/resources/{a["slug"]}'), 'name': a['title']}
              for i, a in enumerate(arts)]}}]}
     hub_ld = '<script type="application/ld+json">' + json.dumps(hub, ensure_ascii=False) + '</script>'
     if '<!-- HUB-LD:START -->' not in s:
@@ -374,7 +378,7 @@ def main():
     sm_path = os.path.join(SITE, 'sitemap.xml')
     sm = open(sm_path, encoding='utf-8').read()
     sm = re.sub(r'  <url><loc>https://codistudio.ai/resources/[^<]+</loc>.*?</url>\n', '', sm)
-    extra = ''.join(f'  <url><loc>{BASE}/resources/{a["slug"]}</loc><lastmod>{a.get("updated", a["date"])}</lastmod></url>\n' for a in arts)
+    extra = ''.join(f'  <url><loc>{BASE}/resources/{a["slug"]}</loc><lastmod>{a.get("updated", a["date"])}</lastmod></url>\n' for a in arts if not a.get('link'))
     sm = sm.replace('</urlset>', extra + '</urlset>')
     open(sm_path, 'w', encoding='utf-8').write(sm)
     print(f'Built {len(arts)} article(s): ' + ', '.join(a['slug'] for a in arts))

@@ -1,4 +1,5 @@
 ---
+seo_title: Why I set up codi studio for the AI era
 title: Why I set up codi studio for the AI era
 slug: why-i-set-up-codi-studio-for-the-ai-era
 topic: Future of work
