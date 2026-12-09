@@ -11,6 +11,7 @@ Only articles that exist as .md files appear on the site. `draft: true` keeps on
 
 ## Front matter
 - `title`, `slug`, `topic` (Strategy, Implementation, AI how-to, Future of work), `date` (YYYY-MM-DD), `excerpt` are required.
+- `link` + `cta` (optional): card-only entry that links to another page, e.g. `link: /ai-agent-guide`, `cta: Get the guide`. No article page is built.
 - `card_title` (shorter title for cards), `description` (meta description), `author`, `order` (tie-break on the same date) are optional.
 - Image rules (Louise, 22 Nov 2026): only a word image (`image_kind: hook`, two lines) or an icon image (`image_kind: icon`). No number images. Alternate word, icon, word by publish order.
 - Image: `image_file: /images/resources/<file>` uses a supplied image. Leave it empty and the build draws one automatically (tools/render_image.py, no browser needed) from `image_kind` (hook or icon), `image_background` (solid or indigo), `image_big`, `image_line1`, `image_line2`, `image_icon` (bars, target, checklist, layers, trend, bulb). The PNG is also the LinkedIn / social preview picture. Never put the article title on the image.
