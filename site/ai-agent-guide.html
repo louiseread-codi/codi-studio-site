@@ -163,11 +163,10 @@ a:hover{color:#35FF9A}
               <label>Company<input type="text" name="COMPANY" autocomplete="organization" required></label>
               <label class="lp-full">Work email<input type="email" name="EMAIL" autocomplete="email" required></label>
             </div>
-            <label class="lp-check"><input type="checkbox" name="NEWSLETTER" value="Yes"><span>Send me the codi studio newsletter: what we're doing and finding with AI. Unsubscribe any time.</span></label>
             <!-- Mailchimp bot trap: leave empty -->
             <div aria-hidden="true" style="position:absolute;left:-5000px"><input type="text" name="b_trap" tabindex="-1" value=""></div>
             <button type="submit" class="lp-btn">Get the guide</button>
-            <p class="lp-small">We'll use your details to send you the guide. See our <a href="/privacy-policy">privacy policy</a>.</p>
+            <p class="lp-small">You'll also get the codi studio newsletter: what we're doing and finding with AI. Unsubscribe any time. <a href="/privacy-policy">Privacy policy</a></p>
             <p class="lp-error" role="alert" hidden></p>
           </form>
           <div id="guide-ready" hidden>
@@ -291,8 +290,8 @@ document.querySelectorAll('[data-rot]').forEach(function(sec){
    (looks like https://codistudio.usX.list-manage.com/subscribe/post?u=...&id=...&f_id=...).
    MC_TAGS = the number from that form's hidden "tags" field, if a tag is set (optional).
    MC_GDPR_ID = the number in the form's "gdpr[...]" email-permission checkbox, if the audience has
-   marketing permissions switched on (optional). The NEWSLETTER audience field (Yes/No) is always sent.
-   Audience fields needed: FNAME, LNAME, JOBTITLE, COMPANY, NEWSLETTER, SOURCE. */
+   marketing permissions switched on (optional).
+   Audience fields needed: FNAME, LNAME, JOBTITLE, COMPANY, SOURCE. */
 (function(){
   var MC_ACTION = '';
   var MC_TAGS = '';
@@ -323,12 +322,10 @@ document.querySelectorAll('[data-rot]').forEach(function(sec){
     btn.disabled = true; btn.textContent = 'Sending...';
     if (!MC_ACTION) { console.warn('Mailchimp form not connected yet'); track('generate_lead'); showGuide(); return; }
     var cb = 'mc' + Date.now();
-    var news = form.NEWSLETTER.checked;
     var q = '&EMAIL=' + encodeURIComponent(email);
     Object.keys(vals).forEach(function(k){ q += '&' + k + '=' + encodeURIComponent(vals[k]); });
-    q += '&NEWSLETTER=' + (news ? 'Yes' : 'No');
     q += '&SOURCE=' + encodeURIComponent(SOURCE);
-    if (news && MC_GDPR_ID) q += '&gdpr[' + MC_GDPR_ID + ']=Y';
+    if (MC_GDPR_ID) q += '&gdpr[' + MC_GDPR_ID + ']=Y';
     if (MC_TAGS) q += '&tags=' + encodeURIComponent(MC_TAGS);
     q += '&c=' + cb;
     var s = document.createElement('script');
