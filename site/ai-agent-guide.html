@@ -291,9 +291,9 @@ document.querySelectorAll('[data-rot]').forEach(function(sec){
    MC_TAGS = the number from that form's hidden "tags" field, if a tag is set (optional).
    MC_GDPR_ID = the number in the form's "gdpr[...]" email-permission checkbox, if the audience has
    marketing permissions switched on (optional).
-   Audience fields needed: FNAME, LNAME, JOBTITLE, COMPANY, SOURCE. */
+   Audience fields: FNAME, LNAME, MMERGE7 (Job title), COMPANY, SOURCE. */
 (function(){
-  var MC_ACTION = '';
+  var MC_ACTION = 'https://codistudio.us9.list-manage.com/subscribe/post?u=97a1f74a79e67af2fd39b099e&id=7948c72784&f_id=00bfdae3f0';
   var MC_TAGS = '';
   var MC_GDPR_ID = '';
   var SOURCE = 'Claude guide';
@@ -315,8 +315,8 @@ document.querySelectorAll('[data-rot]').forEach(function(sec){
     e.preventDefault();
     err.hidden = true;
     var email = form.EMAIL.value.trim();
-    var vals = {FNAME: form.FNAME.value.trim(), LNAME: form.LNAME.value.trim(), JOBTITLE: form.JOBTITLE.value.trim(), COMPANY: form.COMPANY.value.trim()};
-    if (!vals.FNAME || !vals.LNAME || !vals.JOBTITLE || !vals.COMPANY) return fail('Please fill in every field.');
+    var vals = {FNAME: form.FNAME.value.trim(), LNAME: form.LNAME.value.trim(), MMERGE7: form.JOBTITLE.value.trim(), COMPANY: form.COMPANY.value.trim()};
+    if (!vals.FNAME || !vals.LNAME || !vals.MMERGE7 || !vals.COMPANY) return fail('Please fill in every field.');
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return fail('Please check your email address.');
     if (form.b_trap.value) return;
     btn.disabled = true; btn.textContent = 'Sending...';
