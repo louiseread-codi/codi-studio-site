@@ -36,3 +36,9 @@ from = "/ai-partner-programme"
 to = "/ai-assessment"
 status = 301
 force = true
+
+# Gated guide PDFs: keep them out of Google (the landing page is the way in)
+[[headers]]
+for = "/downloads/*"
+[headers.values]
+X-Robots-Tag = "noindex"
