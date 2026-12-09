@@ -63,13 +63,13 @@ a:hover{color:#35FF9A}
 /* Guide landing page */
 .lp-wrap{max-width:1200px;margin:0 auto;padding:0 32px}
 .lp-hero{padding:72px 0 88px}
-.lp-grid{display:grid;grid-template-columns:1.15fr 0.85fr;gap:64px;align-items:center}
+.lp-grid{display:grid;grid-template-columns:1.1fr 0.9fr;gap:56px;align-items:start}
 .lp-eyebrow{margin:0 0 14px;font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#8DFFBE}
 .lp h1{margin:0 0 12px;font-size:clamp(38px,4.8vw,60px);font-weight:700;letter-spacing:-0.045em;line-height:1.04;color:#fff;text-wrap:balance}
 .lp h1 .accent{color:#8DFFBE}
 .lp-sub{margin:0 0 22px;font-size:clamp(20px,2vw,24px);font-weight:600;letter-spacing:-0.02em;color:#fff}
 .lp-lead{margin:0 0 32px;font-size:17px;line-height:1.7;color:#fff;max-width:640px}
-.lp-card{background:#1E1034;border:1px solid rgba(139,75,255,0.45);border-radius:28px;padding:28px;max-width:620px;position:relative}
+.lp-card{background:#1E1034;border:1px solid rgba(139,75,255,0.45);border-radius:28px;padding:28px;position:relative}
 .lp-form-title{margin:0 0 16px;font-size:22px;font-weight:700;letter-spacing:-0.03em;color:#fff}
 .lp-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
 .lp-fields label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:500;color:#fff}
@@ -84,11 +84,11 @@ a:hover{color:#35FF9A}
 .lp-full{grid-column:1/-1}
 .lp-check{display:flex;gap:12px;align-items:flex-start;margin:0 0 18px;font-size:14px;line-height:1.5;color:#fff;cursor:pointer}
 .lp-check input{flex:none;width:20px;height:20px;margin:1px 0 0;accent-color:#35FF9A;cursor:pointer}
-.lp-pages{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1100px}
+.lp-pages{display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
 .lp-pages figure{margin:0}
 .lp-pages img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid rgba(228,204,255,0.16)}
 .lp-pages figcaption{margin-top:12px;font-size:14px;font-weight:600;color:#fff}
-@media (max-width:900px){.lp-pages{grid-template-columns:1fr 1fr}}
+@media (max-width:900px){.lp-pages{grid-template-columns:1fr 1fr}.lp-pages figure:first-child{grid-column:1/-1;max-width:50%}}
 .lp-error{margin:12px 0 0;font-size:14px;color:#FF3D9A}
 .lp-ready-text{margin:0 0 18px;font-size:16px;line-height:1.6;color:#fff}
 .lp-cover img{display:block;width:100%;max-width:440px;margin:0 auto;height:auto;border-radius:16px;transform:none}
@@ -151,8 +151,9 @@ a:hover{color:#35FF9A}
         <p class="lp-eyebrow">Free guide</p>
         <h1>How to build your first AI agent <span class="accent">in Claude</span></h1>
         <p class="lp-sub">A PA that runs your day</p>
-        <p class="lp-lead">This guide shows you how to build your first AI agent in Claude, step by step. I explain the difference between an assistant, an automation and an agent, and show you how two of my own agents work. Then we build a PA agent together: one that drafts your emails, plans your day, gets you ready for meetings and rearranges everything when life gets in the way. Every step comes with a prompt to copy, so you can have it running by the end of the week.</p>
+        <p class="lp-lead">This guide shows you how to build your first AI agent in Claude, step by step. We explain the difference between an assistant, an automation and an agent, and show you how two of our own agents work. Then we build a PA agent together: one that drafts your emails, plans your day, gets you ready for meetings and rearranges everything when life gets in the way. Every step comes with a prompt to copy, so you can have it running by the end of the week.</p>
 
+      </div>
         <div class="lp-card" id="get">
           <form id="guide-form" novalidate>
             <p class="lp-form-title">Get the guide</p>
@@ -175,10 +176,6 @@ a:hover{color:#35FF9A}
             <a class="lp-btn" id="guide-download" href="/downloads/how-to-build-your-first-ai-agent-in-claude.pdf" download>Download the guide (PDF)</a>
           </div>
         </div>
-      </div>
-      <div class="lp-cover">
-        <img src="/images/guides/first-ai-agent-cover.jpg" alt="The first page of the guide How to build your first AI agent in Claude" width="909" height="1287">
-      </div>
     </div>
   </section>
 
@@ -187,15 +184,16 @@ a:hover{color:#35FF9A}
       <p class="lp-eyebrow">In this guide</p>
       <ul class="lp-list">
         <li>The difference between an AI assistant, an automation and an agent</li>
-        <li>How two of my agents work, broken down step by step</li>
+        <li>How two of our agents work, broken down step by step</li>
         <li>What to think about before you hand work over to AI: your data, your accounts and keeping a person in the loop</li>
         <li>How to build a PA agent in Claude, with prompts to copy</li>
         <li>10 more agents you can build next</li>
       </ul>
       <p class="lp-eyebrow" style="margin-top:56px">A look inside</p>
       <div class="lp-pages">
+        <figure><img src="/images/guides/first-ai-agent-cover.jpg" alt="The cover of the guide How to build your first AI agent in Claude" loading="lazy" width="909" height="1287"><figcaption>The guide</figcaption></figure>
         <figure><img src="/images/guides/first-ai-agent-page-2.jpg" alt="Guide page: But what even is an agent? with the four levels of AI" loading="lazy" width="744" height="1053"><figcaption>The four levels of AI</figcaption></figure>
-        <figure><img src="/images/guides/first-ai-agent-page-4.jpg" alt="Guide page: how Walt, the content agent, is built" loading="lazy" width="744" height="1053"><figcaption>How my content agent works</figcaption></figure>
+        <figure><img src="/images/guides/first-ai-agent-page-4.jpg" alt="Guide page: how Walt, the content agent, is built" loading="lazy" width="744" height="1053"><figcaption>How our content agent works</figcaption></figure>
         <figure><img src="/images/guides/first-ai-agent-page-10.jpg" alt="Guide page: the to-do list and morning brief behind the plan my day skill" loading="lazy" width="744" height="1053"><figcaption>Your PA's morning brief</figcaption></figure>
         <figure><img src="/images/guides/first-ai-agent-page-14.jpg" alt="Guide page: 10 other agents you can go and build today" loading="lazy" width="744" height="1053"><figcaption>10 more agents to build</figcaption></figure>
       </div>
@@ -205,10 +203,10 @@ a:hover{color:#35FF9A}
 
   <section class="lp-author">
     <div class="lp-wrap lp-author-grid">
-      <img src="/images/louise-read-portrait.webp" alt="Louise Read" class="lp-author-photo" loading="lazy">
+      <img src="/images/louise-read-ai-in-practice-workshop.jpg" alt="An AI in practice workshop run by codi studio" class="lp-author-photo" loading="lazy">
       <div>
-        <p class="lp-eyebrow">About Louise</p>
-        <p>Louise Read is the founder of codi studio. She spent 16 years at the front of technology as a marketing leader at Experian, Brightpearl and Klaviyo, where she was the first marketing leader in EMEA. For the last five years she has taken AI products to market, long before most businesses were using tools like ChatGPT and Claude, including some of the first AI agents in 2024. She has been building automated workflows for marketing teams for a decade, and has helped more than 100 business leaders find where AI will add value and implement it.</p>
+        <p class="lp-eyebrow">About codi studio</p>
+        <p>codi studio is the AI partner that drives commercial value from AI. We get to know your business first, find where AI will make the biggest commercial difference, and help you implement it with the people who will own it. We protect what makes your business unique, and we'll tell you when AI isn't the answer.</p>
         <a class="lp-btn lp-btn-line" href="#get">Get the guide</a>
       </div>
     </div>
