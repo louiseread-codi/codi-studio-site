@@ -292,11 +292,12 @@ document.querySelectorAll('[data-rot]').forEach(function(sec){
    MC_TAGS = the number from that form's hidden "tags" field, if a tag is set (optional).
    MC_GDPR_ID = the number in the form's "gdpr[...]" email-permission checkbox, if the audience has
    marketing permissions switched on (optional). The NEWSLETTER audience field (Yes/No) is always sent.
-   Audience fields needed: FNAME, LNAME, JOBTITLE, COMPANY, NEWSLETTER. */
+   Audience fields needed: FNAME, LNAME, JOBTITLE, COMPANY, NEWSLETTER, SOURCE. */
 (function(){
   var MC_ACTION = '';
   var MC_TAGS = '';
   var MC_GDPR_ID = '';
+  var SOURCE = 'Claude guide';
   var form = document.getElementById('guide-form');
   var ready = document.getElementById('guide-ready');
   var err = form.querySelector('.lp-error');
@@ -326,6 +327,7 @@ document.querySelectorAll('[data-rot]').forEach(function(sec){
     var q = '&EMAIL=' + encodeURIComponent(email);
     Object.keys(vals).forEach(function(k){ q += '&' + k + '=' + encodeURIComponent(vals[k]); });
     q += '&NEWSLETTER=' + (news ? 'Yes' : 'No');
+    q += '&SOURCE=' + encodeURIComponent(SOURCE);
     if (news && MC_GDPR_ID) q += '&gdpr[' + MC_GDPR_ID + ']=Y';
     if (MC_TAGS) q += '&tags=' + encodeURIComponent(MC_TAGS);
     q += '&c=' + cb;
