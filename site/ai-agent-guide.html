@@ -81,6 +81,14 @@ a:hover{color:#35FF9A}
 .lp-btn-line{background:transparent;color:#fff!important;border:1.5px solid rgba(228,204,255,0.6);margin-top:8px}
 .lp-btn-line:hover{background:rgba(255,255,255,0.08)}
 .lp-small{margin:14px 0 0;font-size:13px;line-height:1.55;color:#CFC4E8}
+.lp-full{grid-column:1/-1}
+.lp-check{display:flex;gap:12px;align-items:flex-start;margin:0 0 18px;font-size:14px;line-height:1.5;color:#fff;cursor:pointer}
+.lp-check input{flex:none;width:20px;height:20px;margin:1px 0 0;accent-color:#35FF9A;cursor:pointer}
+.lp-pages{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1100px}
+.lp-pages figure{margin:0}
+.lp-pages img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid rgba(228,204,255,0.16)}
+.lp-pages figcaption{margin-top:12px;font-size:14px;font-weight:600;color:#fff}
+@media (max-width:900px){.lp-pages{grid-template-columns:1fr 1fr}}
 .lp-error{margin:12px 0 0;font-size:14px;color:#FF3D9A}
 .lp-ready-text{margin:0 0 18px;font-size:16px;line-height:1.6;color:#fff}
 .lp-cover img{display:block;width:100%;max-width:440px;margin:0 auto;height:auto;border-radius:16px;transform:none}
@@ -150,12 +158,16 @@ a:hover{color:#35FF9A}
             <p class="lp-form-title">Get the guide</p>
             <div class="lp-fields">
               <label>First name<input type="text" name="FNAME" autocomplete="given-name" required></label>
-              <label>Work email<input type="email" name="EMAIL" autocomplete="email" required></label>
+              <label>Last name<input type="text" name="LNAME" autocomplete="family-name" required></label>
+              <label>Job title<input type="text" name="JOBTITLE" autocomplete="organization-title" required></label>
+              <label>Company<input type="text" name="COMPANY" autocomplete="organization" required></label>
+              <label class="lp-full">Work email<input type="email" name="EMAIL" autocomplete="email" required></label>
             </div>
+            <label class="lp-check"><input type="checkbox" name="NEWSLETTER" value="Yes"><span>Send me the codi studio newsletter: what we're doing and finding with AI. Unsubscribe any time.</span></label>
             <!-- Mailchimp bot trap: leave empty -->
             <div aria-hidden="true" style="position:absolute;left:-5000px"><input type="text" name="b_trap" tabindex="-1" value=""></div>
             <button type="submit" class="lp-btn">Get the guide</button>
-            <p class="lp-small">We'll also send you the codi studio newsletter: what we're doing and finding with AI. Unsubscribe any time. <a href="/privacy-policy">Privacy policy</a></p>
+            <p class="lp-small">We'll use your details to send you the guide. See our <a href="/privacy-policy">privacy policy</a>.</p>
             <p class="lp-error" role="alert" hidden></p>
           </form>
           <div id="guide-ready" hidden>
@@ -181,6 +193,14 @@ a:hover{color:#35FF9A}
         <li>How to build a PA agent in Claude, with prompts to copy</li>
         <li>10 more agents you can build next</li>
       </ul>
+      <p class="lp-eyebrow" style="margin-top:56px">A look inside</p>
+      <div class="lp-pages">
+        <figure><img src="/images/guides/first-ai-agent-page-2.jpg" alt="Guide page: But what even is an agent? with the four levels of AI" loading="lazy" width="744" height="1053"><figcaption>The four levels of AI</figcaption></figure>
+        <figure><img src="/images/guides/first-ai-agent-page-4.jpg" alt="Guide page: how Walt, the content agent, is built" loading="lazy" width="744" height="1053"><figcaption>How my content agent works</figcaption></figure>
+        <figure><img src="/images/guides/first-ai-agent-page-10.jpg" alt="Guide page: the to-do list and morning brief behind the plan my day skill" loading="lazy" width="744" height="1053"><figcaption>Your PA's morning brief</figcaption></figure>
+        <figure><img src="/images/guides/first-ai-agent-page-14.jpg" alt="Guide page: 10 other agents you can go and build today" loading="lazy" width="744" height="1053"><figcaption>10 more agents to build</figcaption></figure>
+      </div>
+      <a class="lp-btn" href="#get" style="margin-top:36px">Get the guide</a>
     </div>
   </section>
 
@@ -269,10 +289,14 @@ document.querySelectorAll('[data-rot]').forEach(function(sec){
 /* Guide sign-up: sends the email to Mailchimp, then shows the download.
    MC_ACTION = the "action" URL from Mailchimp: Audience > Signup forms > Embedded forms
    (looks like https://codistudio.usX.list-manage.com/subscribe/post?u=...&id=...&f_id=...).
-   MC_TAGS = the number from that form's hidden "tags" field, if a tag is set (optional). */
+   MC_TAGS = the number from that form's hidden "tags" field, if a tag is set (optional).
+   MC_GDPR_ID = the number in the form's "gdpr[...]" email-permission checkbox, if the audience has
+   marketing permissions switched on (optional). The NEWSLETTER audience field (Yes/No) is always sent.
+   Audience fields needed: FNAME, LNAME, JOBTITLE, COMPANY, NEWSLETTER. */
 (function(){
   var MC_ACTION = '';
   var MC_TAGS = '';
+  var MC_GDPR_ID = '';
   var form = document.getElementById('guide-form');
   var ready = document.getElementById('guide-ready');
   var err = form.querySelector('.lp-error');
@@ -290,14 +314,21 @@ document.querySelectorAll('[data-rot]').forEach(function(sec){
   form.addEventListener('submit', function(e){
     e.preventDefault();
     err.hidden = true;
-    var email = form.EMAIL.value.trim(), fname = form.FNAME.value.trim();
-    if (!fname) return fail('Please add your first name.');
+    var email = form.EMAIL.value.trim();
+    var vals = {FNAME: form.FNAME.value.trim(), LNAME: form.LNAME.value.trim(), JOBTITLE: form.JOBTITLE.value.trim(), COMPANY: form.COMPANY.value.trim()};
+    if (!vals.FNAME || !vals.LNAME || !vals.JOBTITLE || !vals.COMPANY) return fail('Please fill in every field.');
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return fail('Please check your email address.');
     if (form.b_trap.value) return;
     btn.disabled = true; btn.textContent = 'Sending...';
     if (!MC_ACTION) { console.warn('Mailchimp form not connected yet'); track('generate_lead'); showGuide(); return; }
     var cb = 'mc' + Date.now();
-    var q = '&EMAIL=' + encodeURIComponent(email) + '&FNAME=' + encodeURIComponent(fname) + (MC_TAGS ? '&tags=' + encodeURIComponent(MC_TAGS) : '') + '&c=' + cb;
+    var news = form.NEWSLETTER.checked;
+    var q = '&EMAIL=' + encodeURIComponent(email);
+    Object.keys(vals).forEach(function(k){ q += '&' + k + '=' + encodeURIComponent(vals[k]); });
+    q += '&NEWSLETTER=' + (news ? 'Yes' : 'No');
+    if (news && MC_GDPR_ID) q += '&gdpr[' + MC_GDPR_ID + ']=Y';
+    if (MC_TAGS) q += '&tags=' + encodeURIComponent(MC_TAGS);
+    q += '&c=' + cb;
     var s = document.createElement('script');
     var timer = setTimeout(function(){ cleanup(); fail('Something went wrong. Please try again.'); }, 12000);
     function cleanup(){ clearTimeout(timer); delete window[cb]; if (s.parentNode) s.parentNode.removeChild(s); }
