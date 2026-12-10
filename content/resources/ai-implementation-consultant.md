@@ -135,7 +135,7 @@ Buying AI licences and running training was the first step. To see a return, the
 
 The right AI implementation consultant brings AI expertise and commercial acumen together: they map the whole business, connect your business context, build with your teams, put guardrails in place, hand over to internal owners and measure every build against commercial outcomes.
 
-codi studio is the AI partner that drives commercial value from AI. Our AI and technology implementation consultants bring business experience from working with large enterprises and start-ups, balancing AI expertise with commercial acumen. We map your business, connect your context, build AI automations and agents with your teams, and measure every build against growth or money saved. We build it with your teams, so it stays theirs. See [the AI Assessment](https://codistudio.ai/ai-assessment), or [book a call](https://calendly.com/louise-read-codi-marketing/30min).
+codi studio is the AI partner that drives commercial value from AI. Our AI and technology implementation consultants bring business experience from working with large enterprises and start-ups, balancing AI expertise with commercial acumen. We map your business, connect your context, build AI automations and agents with your teams, and measure every build against growth or money saved. We build it with your teams, so it stays theirs. See [the AI Assessment](https://codistudio.ai/ai-assessment), or [book a call](https://calendly.com/louise-read-codi-studio/30min).
 
 ## Don’t just take it from us
 
