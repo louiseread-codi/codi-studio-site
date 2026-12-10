@@ -91,7 +91,7 @@ Helping businesses bring AI into their business, so it reduces their costs and i
 
 ## **Where to start**
 
-If your business is spending on AI and you can't yet see it on the P\&L, [book a 30-minute call](https://calendly.com/louise-read-codi-marketing/30min) and we'll talk through where AI could add value in your business.
+If your business is spending on AI and you can't yet see it on the P\&L, [book a 30-minute call](https://calendly.com/louise-read-codi-studio/30min) and we'll talk through where AI could add value in your business.
 
 ## **FAQs**
 
