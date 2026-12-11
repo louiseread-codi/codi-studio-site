@@ -6,7 +6,7 @@ topic: Strategy
 date: 2026-11-20
 order: 3
 card_title: Your AI is a very expensive training pilot
-author: Louise Read, founder, codi studio
+author: Louise Read, CEO, codi studio
 excerpt: Only 37% of companies report any profit impact from AI. Why AI has become a cost centre, and how to get it onto your P&L in 2027.
 description: Most businesses are paying for AI with nothing to show on the P&L. Why handing AI to employees doesn't work, and five steps to make it pay in 2027.
 image_file: /images/resources/your-ai-is-a-very-expensive-training-pilot.png
@@ -83,7 +83,7 @@ Measure before you build, so the comparison is honest.
 ## **The question to ask this week**
 
 If your AI spend is growing and you can't point to more revenue, a cost that has left the business, or time that has gone into growth, AI is a cost centre in your business. Put another way, it's a very expensive training pilot.  
-If that sounds familiar, [book a 30-minute call](https://calendly.com/louise-read-codi-marketing/30min) and we'll look at where AI could earn its place on your P\&L.
+If that sounds familiar, [book a 30-minute call](https://calendly.com/louise-read-codi-studio/30min) and we'll look at where AI could earn its place on your P\&L.
 
 ## **FAQs**
 

@@ -4,7 +4,7 @@ slug: best-ai-implementation-partners-uk
 topic: Implementation
 date: 2026-11-23
 card_title: The best AI implementation partners in the UK
-author: Louise Read, founder, Codi Studio
+author: Louise Read, CEO, codi studio
 excerpt: The best AI implementation partners in the UK for 2026, by specialism: whole-business AI partners, data, Microsoft Copilot, training, governance and AI security.
 description: The best AI implementation partners in the UK for 2026, by specialism: whole-business AI partners, data, Microsoft Copilot, training, governance and AI security.
 image_file:
@@ -293,7 +293,7 @@ There's no shortage of people offering AI help in the UK. The trick is matching 
 
 If you want AI working across your whole business, planned centrally, built with your people and measured against commercial outcomes, that's what we do at Codi Studio. If you need help with one specific part, like data, security or certification, the specialists above are some of the best in the country.
 
-**Ready to find where AI will add value in your business? [Book a call with Codi Studio](https://calendly.com/louise-read-codi-marketing/30min).**
+**Ready to find where AI will add value in your business? [Book a call with Codi Studio](https://calendly.com/louise-read-codi-studio/30min).**
 
 ## FAQs
 

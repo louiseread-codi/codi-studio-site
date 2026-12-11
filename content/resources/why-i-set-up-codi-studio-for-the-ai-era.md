@@ -6,7 +6,7 @@ topic: Future of work
 date: 2026-11-20
 order: 1
 author: codi studio
-excerpt: We asked our founder, Louise Read, why she set up codi studio, and what running a business on ten AI agents has taught her.
+excerpt: We asked our CEO, Louise Read, why she set up codi studio, and what running a business on ten AI agents has taught her.
 description: Why Louise Read set up codi studio: what she saw inside businesses spending on AI, and what running a business on ten AI agents taught her.
 image_file: /images/resources/why-i-set-up-codi-studio-for-the-ai-era.png
 image_kind: hook
@@ -15,7 +15,7 @@ image_line1: Ten agents.
 image_line2: One founder.
 ---
 
-We sat down with our founder, Louise Read, to ask why she set up codi studio. Louise spent 16 years as a technology marketing leader at companies including Experian, Brightpearl and Klaviyo, and the last five taking AI products to market. Before codi studio, she set up and ran a marketing agency with a team of ten. Today she carries a similar level of work with a team of ten AI agents behind her.
+We sat down with our CEO, Louise Read, to ask why she set up codi studio. Louise spent 16 years as a technology marketing leader at companies including Experian, Brightpearl and Klaviyo, and the last five taking AI products to market. Before codi studio, she set up and ran a marketing agency with a team of ten. Today she carries a similar level of work with a team of ten AI agents behind her.
 
 Here's the conversation, in her words.
 
@@ -91,7 +91,7 @@ Helping businesses bring AI into their business, so it reduces their costs and i
 
 ## **Where to start**
 
-If your business is spending on AI and you can't yet see it on the P\&L, [book a 30-minute call](https://calendly.com/louise-read-codi-marketing/30min) and we'll talk through where AI could add value in your business.
+If your business is spending on AI and you can't yet see it on the P\&L, [book a 30-minute call](https://calendly.com/louise-read-codi-studio/30min) and we'll talk through where AI could add value in your business.
 
 ## **FAQs**
 

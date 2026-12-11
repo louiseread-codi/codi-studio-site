@@ -6,7 +6,7 @@ topic: Implementation
 date: 2026-11-25
 order: 1
 card_title: What does an AI implementation consultant do?
-author: Louise Read, founder, codi studio
+author: Louise Read, CEO, codi studio
 excerpt: What an AI implementation consultant does, how they differ from AI coaches and AI experts, and how to choose the right one.
 description: What an AI implementation consultant actually does, how they differ from AI coaches and experts, the red flags to watch for, and how to choose the right one.
 image_file: /images/resources/ai-implementation-consultant.png
@@ -135,13 +135,13 @@ Buying AI licences and running training was the first step. To see a return, the
 
 The right AI implementation consultant brings AI expertise and commercial acumen together: they map the whole business, connect your business context, build with your teams, put guardrails in place, hand over to internal owners and measure every build against commercial outcomes.
 
-codi studio is the AI partner that drives commercial value from AI. Our AI and technology implementation consultants bring business experience from working with large enterprises and start-ups, balancing AI expertise with commercial acumen. We map your business, connect your context, build AI automations and agents with your teams, and measure every build against growth or money saved. We build it with your teams, so it stays theirs. See [the AI Assessment](https://codistudio.ai/ai-assessment), or [book a call](https://calendly.com/louise-read-codi-marketing/30min).
+codi studio is the AI partner that drives commercial value from AI. Our AI and technology implementation consultants bring business experience from working with large enterprises and start-ups, balancing AI expertise with commercial acumen. We map your business, connect your context, build AI automations and agents with your teams, and measure every build against growth or money saved. We build it with your teams, so it stays theirs. See [the AI Assessment](https://codistudio.ai/ai-assessment), or [book a call](https://calendly.com/louise-read-codi-studio/30min).
 
 ## Don’t just take it from us
 
 ***"Codi studio mapped out my whole business, identifying where AI would help and where it wouldn't, and gave me a roadmap with clear priorities. Then they turned my existing processes into AI automations and agents across finance, marketing and operations. I saw an immediate jump in traffic to my site, almost doubling in a week from one automation. Adding new products to my store used to take days and now takes a couple of hours. I started out with very little confidence in AI, and now I'm telling everyone about it."***
 
-Clementina Harrison, Founder, Beeaches Art
+Clementina Harrison, Founder, Beeches Art Collective
 
 ## FAQs
 

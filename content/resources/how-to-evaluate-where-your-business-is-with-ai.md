@@ -6,7 +6,7 @@ topic: AI how-to
 date: 2026-11-20
 order: 2
 card_title: How to evaluate where your business is with AI
-author: Louise Read, founder, codi studio
+author: Louise Read, CEO, codi studio
 excerpt: The four levels we use to evaluate AI in a business, what each looks like, and how to tell where yours really sits.
 description: Where is your business with AI? Use the four levels of AI in business to see where you are today, what the next level looks like and where to aim by 2027.
 image_file: /images/resources/how-to-evaluate-where-your-business-is-with-ai.png
@@ -137,7 +137,7 @@ Ask yourself, and then ask your team:
 
 There's a huge opportunity in 2027 to make AI a growth lever for your business. It starts with mapping out your entire business and identifying the areas to automate, while holding back on what makes you unique.  
 Done well, AI can accelerate profit margins and commercial growth while reducing costs. That comes from moving through these levels, and especially from reaching level 4: redesigning your organisation around AI, for the AI era.  
-At codi studio, we start by mapping the business. If you'd like to find out where your business really sits and what to do next, [book a 30-minute call](https://calendly.com/louise-read-codi-marketing/30min).
+At codi studio, we start by mapping the business. If you'd like to find out where your business really sits and what to do next, [book a 30-minute call](https://calendly.com/louise-read-codi-studio/30min).
 
 ## **FAQs**
 

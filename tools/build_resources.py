@@ -19,7 +19,7 @@ SITE = os.path.join(ROOT, 'site')
 CONTENT = os.path.join(ROOT, 'content', 'resources')
 BASE = 'https://codistudio.ai'
 SAME_AS = ['https://www.linkedin.com/company/codi-studio', 'https://www.youtube.com/channel/UCgojBGcJphn3vuFl9xBCvhg']  # Codi Studio's own profiles
-CALENDLY = 'https://calendly.com/louise-read-codi-marketing/30min'
+CALENDLY = 'https://calendly.com/louise-read-codi-studio/30min'
 
 TOPICS = {  # topic: (colour, tag text colour)
     'Strategy': ('#8DFFBE', '#12032E'),
