@@ -52,7 +52,7 @@ Getting from there to AI that shows up in the numbers takes several kinds of hel
 
 ## 1. Best whole-business AI implementation partner: Codi Studio
 
-**Louise Read: AI Implementation Expert & Founder at Codi Studio** [codistudio.ai](https://codistudio.ai)
+**Louise Read: AI Implementation Expert & CEO at Codi Studio** [codistudio.ai](https://codistudio.ai)
 
 If you know your business needs AI but not where to start, or you've handed out licences and seen nothing change, you need a partner who looks at the whole business first and the technology second.
 
