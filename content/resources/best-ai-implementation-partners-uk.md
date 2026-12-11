@@ -58,7 +58,7 @@ If you know your business needs AI but not where to start, or you've handed out 
 
 Codi Studio is the AI partner for businesses turning over £1M to £25M. We find where AI will have the greatest commercial impact and make it part of how your business runs, so it shows up on the P&L. What you get: a team that uses AI safely from day one, an AI roadmap for the whole business ranked by commercial impact, and automations and agents that drive growth, owned by your own people so the knowledge stays in the business.
 
-Founder [Louise Read](/about) spent 16 years as a technology marketing leader at companies including Experian, Brightpearl and Klaviyo, and the last five taking AI products to market. She runs Codi Studio with its own team of AI agents and has helped more than 100 business leaders find where AI will add value. In her words: "AI itself isn't the competitive advantage. The competitive advantage is being able to implement it successfully in your organisation and get it working for you in a way that provides commercial impact."
+CEO [Louise Read](/about) spent 16 years as a technology marketing leader at companies including Experian, Brightpearl and Klaviyo, and the last five taking AI products to market. She runs Codi Studio with its own team of AI agents and has helped more than 100 business leaders find where AI will add value. In her words: "AI itself isn't the competitive advantage. The competitive advantage is being able to implement it successfully in your organisation and get it working for you in a way that provides commercial impact."
 
 **Why they're best in class**
 
