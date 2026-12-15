@@ -3,7 +3,7 @@ seo_title: The Future of AI in Business: 5 Predictions for 2027
 title: 5 AI predictions for 2027: the year AI has to pay its way
 slug: ai-predictions-2027
 topic: Future of work
-date: 2026-12-16
+date: 2026-12-15
 card_title: 5 AI predictions for 2027
 author: Louise Read, CEO, codi studio
 excerpt: Where AI in business is heading in 2027, from profit and voice to AI owners and the companies pulling ahead, and where to start.
