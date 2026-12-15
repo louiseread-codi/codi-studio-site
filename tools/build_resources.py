@@ -92,7 +92,11 @@ def md_to_html(md):
         nonlocal para, pending_q
         if para:
             txt = ' '.join(para).strip()
-            if txt.startswith('***') and txt.endswith('***'):
+            pic = re.fullmatch(r'!\[([^\]]*)\]\(([^)]+)\)', txt)
+            if pic:  # an image on its own line: ![alt text](/images/...)
+                out.append(f'<p><img src="{esc(pic.group(2))}" alt="{esc(pic.group(1))}" loading="lazy" '
+                           f'style="display:block;width:100%;height:auto;border-radius:20px"></p>')
+            elif txt.startswith('***') and txt.endswith('***'):
                 out.append(f'<blockquote><p>{inline(txt.strip("*"))}</p></blockquote>')
             else:
                 out.append(f'<p>{inline(txt)}</p>')
