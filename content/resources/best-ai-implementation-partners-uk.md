@@ -1,318 +1,172 @@
 ---
-title: The best AI implementation partners in the UK (2026)
+seo_title: Best AI Implementation Partners in the UK (2027)
+title: The best AI implementation partners in the UK (2027)
 slug: best-ai-implementation-partners-uk
 topic: Implementation
-date: 2026-11-23
+date: 2027-01-05
 card_title: The best AI implementation partners in the UK
 author: Louise Read, CEO, codi studio
-excerpt: The best AI implementation partners in the UK for 2026, by specialism: whole-business AI partners, data, Microsoft Copilot, training, governance and AI security.
-description: The best AI implementation partners in the UK for 2026, by specialism: whole-business AI partners, data, Microsoft Copilot, training, governance and AI security.
-image_file:
+excerpt: The best AI implementation partners in the UK for 2027, from whole-business partners to AI governance, IT security, training and data quality.
+description: The best AI implementation partners in the UK for 2027, from whole-business partners to AI governance, IT security, training and data quality.
+image_file: /images/resources/best-ai-implementation-partners-uk.png
 image_kind: hook
 image_background: solid
 image_line1: The right partner
 image_line2: for the job.
 ---
 
-The best AI implementation partner for most UK businesses turning over £1M to £25M is a whole-business partner such as Codi Studio, which maps how the business works, finds where AI will make the biggest commercial difference and gets it working with your team. Alongside that, specialists cover the parts a business can't do itself: Advancing Analytics for data foundations, Transparity for Microsoft Copilot, Multiverse for large-scale training, BSI for AI governance certification, Mindgard for AI security, and sector experts for government, legal and machine learning engineering.
+The best AI implementation partner for an established UK business is one that understands your whole business first, finds where AI will have a commercial impact, and builds it with your team so that you own it. That's what we do at codi studio.
 
-**In this article**
+You may also need some specialists along the way. AI touches your data, your security, your people and your policies, and no single partner is an expert in all of it. So in this article, I'll explain the different types of AI implementation partner, what to look for, and who I'd speak to for each part:
 
-* Why trust us?
-* The best AI implementation partners at a glance
-* The specialists, by category
-* How to choose an AI implementation partner
-* FAQs
+* **For the whole business:** codi studio
+* **For AI governance:** Louise Humpington, Kairosynthesis
+* **For IT support, cybersecurity and Microsoft 365 licences:** Fortem IT
+* **For AI training at scale:** Maven
+* **For cleaning up your data:** Experian
 
-## Why trust us?
+## What is an AI implementation partner?
 
-Implementing AI is our whole job. Every week we sit with leadership teams, map how their business actually runs and build AI into it with their people. That means we also see, very quickly, the moments when a client needs someone with a different specialism: a data platform that isn't ready, a security review before an agent goes live, a certification their customers are asking for.
+**An AI implementation partner helps you decide where AI belongs in your business, builds it with your team, puts the right guardrails in place and measures whether it's working.**
 
-So this is a short list: the specialists we'd point a client to for the parts of the job that sit alongside ours. We've checked every firm, person and fact on this list.
+The term gets used for lots of different things, and that's where it becomes confusing. Most people offering AI help fall into one of two groups:
 
-## Why "AI implementation" means so many different things
+* **AI trainers** teach your team how to use the tools you already have. Your team comes away more confident, but the way the business works hasn't changed.
+* **AI builders** create automations and agents for you. They're often very technical, but what they build isn't always tied to a commercial goal, and your team may not know how to run it once they've gone.
 
-Ask any leadership team whether their business uses AI and the answer is almost always the same: we use it everywhere. Look inside, and people are drafting emails faster and summarising their meetings, but very few businesses have redesigned a single workflow. What gets reported as adoption is, in practice, dabbling.
+You need both of those things, and you need somebody to join them up. A good AI implementation partner starts with your business goals, speaks your language rather than technical language, and makes sure your own team can run what's been built. I've written more about this in our guide to [what an AI implementation consultant does](https://codistudio.ai/resources/ai-implementation-consultant).
 
-Getting from there to AI that shows up in the numbers takes several kinds of help. Someone has to plan it across the business. Someone has to get the data in order. Someone has to make sure it's safe, secure and compliant. And someone has to train the people who will use it. Very few firms do all of that well, which is why it pays to know who the specialists are.
+## Why you should trust codi studio as the best AI implementation partner
 
-## The best AI implementation partners at a glance
+Every week, we sit down with leadership teams and map out how their business runs and what they want AI to do for it. We've now helped more than 100 business leaders, including a number of businesses across professional services.
 
-| # | Best for | Specialist | Who leads it | Based |
-| :- | :- | :- | :- | :- |
-| 1 | Whole-business AI implementation | Codi Studio | Louise Read | UK |
-| 2 | Data and engineering foundations | Advancing Analytics | Terry McCann | London |
-| 3 | Microsoft Copilot rollout | Transparity | [Jodie Ashwood, confirm] | London |
-| 4 | AI training at scale | Multiverse | Euan Blair | UK |
-| 5 | AI governance certification (ISO/IEC 42001) | BSI | Omkar Joshi | London |
-| 6 | AI security testing | Mindgard | Dr Peter Garraghan | London |
-| 7 | Public sector AI | Actonomy (Kainos) | Ruth McGuinness | Belfast and UK |
-| 8 | Machine learning engineering | Fuzzy Labs | Matt Squire | Manchester |
-| 9 | Legal AI transformation | D2 Legal Technology | Akber Datoo | London |
+What we see most often is a business that's bought the licences, run the training and still can't say what it's getting back. So we work differently:
 
-## 1. Best whole-business AI implementation partner: Codi Studio
+* **We start with commercial value.** We help you identify the areas of your business that are right for AI, and the ones that should stay human. Every idea is tied to growth or money saved.
+* **We build it with you.** We sit alongside your team and build in your own systems, so the ownership and the knowledge stay inside your business.
+* **Governance is there from the start.** Your AI policy, your data and your human approvals are agreed before anything goes live.
+* **Your team knows how to use it.** We make sure everybody understands AI, then we roll out what we've built properly and train people on the actual automations and agents they'll be using.
 
-**Louise Read: AI Implementation Expert & CEO at Codi Studio** [codistudio.ai](https://codistudio.ai)
+### The codi method: design, build, grow
 
-If you know your business needs AI but not where to start, or you've handed out licences and seen nothing change, you need a partner who looks at the whole business first and the technology second.
+The codi method is our own methodology for taking a business through AI, from the first conversation to measuring the results. It's there so that nobody starts building without a clear roadmap and plan.
 
-Codi Studio is the AI partner for businesses turning over £1M to £25M. We find where AI will have the greatest commercial impact and make it part of how your business runs, so it shows up on the P&L. What you get: a team that uses AI safely from day one, an AI roadmap for the whole business ranked by commercial impact, and automations and agents that drive growth, owned by your own people so the knowledge stays in the business.
+1. **Design.** We find where AI will have the greatest commercial value. We interview people across your business, review the software you already use and look at what makes you unique, so you can protect it. You come away with a prioritised AI roadmap, showing what each opportunity is worth and its level of risk.
+2. **Build.** You choose where to start, and we build one automation or agent at a time with your team. Each one is tested on real work, with guardrails that match its level of risk, and you have a record of what's live and who's responsible for it.
+3. **Grow.** We measure the results against where you started, train your team and review everything regularly. You keep what works, improve what could be better and switch off what isn't helping.
 
-CEO [Louise Read](/about) spent 16 years as a technology marketing leader at companies including Experian, Brightpearl and Klaviyo, and the last five taking AI products to market. She runs Codi Studio with its own team of AI agents and has helped more than 100 business leaders find where AI will add value. In her words: "AI itself isn't the competitive advantage. The competitive advantage is being able to implement it successfully in your organisation and get it working for you in a way that provides commercial impact."
+Governance runs through all three stages, including data protection and the EU AI Act.
 
-**Why they're best in class**
+### What our clients say
 
-* **Business first, AI second.** We agree where AI will add value, and where it won't, before anything is built. Some things should never be automated, and we help you decide which.
-* **One roadmap for the whole business.** Instead of every department buying its own tools, AI is planned centrally and ranked by commercial impact.
-* **Measured on growth.** We measure AI on growth first, money saved second and time back last, so you can see what it does for the P&L.
+*"Codi studio mapped out my whole business, identifying where AI would help and where it wouldn't, and gave me a roadmap with clear priorities. Then they turned my existing processes into AI automations and agents across finance, marketing and operations."*
 
-***"Insightful and engaging, exactly what we needed. Your depth of knowledge and experience was evident, yet you made a complex subject accessible to a novice audience." Bridie Sullivan, CEO, Herefordshire Community Foundation***
+*Clementina Harrison, Founder, Beeches Art Collective*
 
-**Services offered**
+*"With so much noise and hype in this space, it was incredibly valuable to have this broken down into tangible steps for our team in the UK and remotely in Portugal and India. It was jargon free and tailored specifically to our business needs. It turned some sceptics of AI into adopters."*
 
-* AI Foundations training and AI use policy
-* Workflow and process mapping
-* AI roadmap, ranked by commercial impact
-* Automations and agents built with your team
-* Roll-out training
-* AI impact measurement
-* Practical AI workshops for leadership teams
+*Tina Patel, Architect and HQ Support, Architect Your Home*
 
-See [the AI Partner Programme](/ai-partner-programme): Whole Business, Department and Executive partnerships.
+## The best AI implementation partners, by what you need
 
-## 2. Best for data and engineering foundations: Advancing Analytics
+There are different types of AI implementation partner, and each one can support you with a different part of the job. If you're looking for somebody to take on the whole business, start with us. If you need help with one specific area, these are the people I'd speak to.
 
-**Terry McCann: Data Platform Expert & CEO at Advancing Analytics** [advancinganalytics.co.uk](https://www.advancinganalytics.co.uk)
+### 1. Best AI implementation partner for the whole business: codi studio
 
-AI is only as good as the data it can reach. If your customer data lives in five systems that don't talk to each other, no amount of clever prompting will fix it. That's when you need a data platform specialist.
+If you know you need AI but you're not sure where to start, or you've rolled it out and can't see a return, you need somebody to look at the whole business before anybody builds anything.
 
-Advancing Analytics builds data platforms on Databricks for enterprise and large mid-market businesses, with clients including SEGA, WPP, Pret, Quilter and PureGym. CEO Terry McCann is a Microsoft MVP with an MSc in Data Science, runs Global AI Bootcamp London and is a regular speaker at data conferences such as SQLBits.
+That's where we come in. Some companies specialise in one type of agent, like a sales agent or a content agent. We think about how the whole business works, which department to start with, and how each piece will help the next. And because we build it with your team, they know how to run it, change it and add to it.
 
-**Why they're best in class**
+**How we can help:**
 
-* Databricks Gold Brickbuilder Partner, and they say they have the only two Databricks MVPs in the UK.
-* For SEGA, they cut insight delivery from about 30 minutes to under 5, across more than 40,000 game events a second.
-* In August 2026 they became the first UK-headquartered consultancy to receive investment from Databricks Ventures.
+* [AI Opportunity Assessment](https://codistudio.ai/ai-assessment): where AI could make or save you money, what each opportunity is worth and which to start with.
+* [CEO Coaching](https://codistudio.ai/ceo-coaching): one-to-one support for leaders who want to understand AI before they roll it out.
+* [AI Speaker & Workshops](https://codistudio.ai/speaking): practical sessions for your leadership team or the whole company.
 
-**Services offered**
+**Best for:** established UK businesses that want AI to show up in their numbers.
 
-* Data strategy
-* Data lakehouse builds
-* Forward deployed engineering
-* Managed services
-* Training
-* Intelligent document processing
+### 2. Best for AI governance: Louise Humpington, Kairosynthesis
 
-**Top tip from Codi Studio:** you don't need perfect data to start with AI. Many of the most valuable early builds work with the documents, emails and spreadsheets you already have. Bring in a data platform specialist when your roadmap shows the next big win depends on joining up your systems.
+AI governance is how you decide what AI is allowed to do in your business, who's responsible for it and how you'd explain its decisions if somebody asked. It's easy to leave until later, and much harder to fix once AI is being used across the company.
 
-## 3. Best for Microsoft Copilot rollout: Transparity
+Louise Humpington is an AI ethics and governance consultant at [Kairosynthesis](https://kairosynthesis.com). Louise's background is in financial services litigation, human rights and international development, including as a Country Director for Oxfam and a Non-Executive Director of Amnesty International UK. We met at a Women of AI event in London. Good governance has to be part of how people work every day, so I'd look for somebody who understands people as well as policy.
 
-**[Jodie Ashwood]: Microsoft AI Expert & Chief Data & AI Officer at Transparity** [transparity.com](https://www.transparity.com)
+**What Kairosynthesis can help with:** AI ethics and policy, understanding the EU AI Act, and training for teams and boards.
 
-If your business runs on Microsoft 365, Copilot is probably already on your radar, and so is the licence bill. A specialist Microsoft partner can tell you whether your data, security and permissions are ready before you roll it out, and help you get Microsoft funding towards it.
+**Best for:** boards and leadership teams who need to know their AI is being used responsibly, especially in regulated industries.
 
-Transparity is a London-based Microsoft partner of more than 280 people, working with mid-market and enterprise organisations and the NHS. Clients include Bupa, Investec, Lush and WWF.
+### 3. Best for IT support, cybersecurity and Microsoft 365: Fortem IT
 
-**Why they're best in class**
+Your AI is only as safe as the systems it's connected to. If everybody can open every file, your AI assistant can find every file too. So before you connect AI to anything, you need an IT and cybersecurity team who can check who has access to what.
 
-* Named a Microsoft Frontier Partner for AI transformation in December 2025.
-* Holds all six Microsoft Solutions Partner designations.
-* Microsoft Partner of the Year 2025 for Nonprofit.
+[Fortem IT](https://www.fortem-it.com) is a technology partner based in Uxbridge. They help businesses choose and manage their Microsoft 365 licences, plan for Copilot and protect their email, devices and data. They work with lots of different suppliers, so they can recommend what fits. Clients on their website include London's Air Ambulance Charity and the law firm Spratt Endicott.
 
-**Services offered**
+**What Fortem IT can help with:** Microsoft 365 and Copilot licences, cybersecurity, backup and recovery, and arranging ongoing IT support.
 
-* Copilot readiness assessments (data, security, governance)
-* Use-case identification
-* Adoption and change management
-* Copilot licensing
-* Microsoft funding support
-* Ongoing governance
+**Best for:** businesses that need their IT, security and licences in order before they roll AI out.
 
-**Top tip from Codi Studio:** Copilot licences on their own rarely change how a business works. Decide which workflows Copilot is for before you buy seats for everyone.
+### 4. Best for AI training at scale: Maven
 
-## 4. Best for AI training at scale: Multiverse
+Sometimes you want lots of people to build their skills in their own area. A platform can be a really good way to do that.
 
-**Euan Blair: AI Upskilling Expert & Founder and CEO at Multiverse** [multiverse.io](https://www.multiverse.io/en-GB)
+[Maven](https://maven.com) is an online learning platform where you're taught live by people who do the job. There are courses on everything from AI for marketers to building your own agents, as well as short lessons you can join at no cost. For larger teams, [Maven for Business](https://maven.com/for-business) has subscriptions that start at 30 people.
 
-For large employers who want hundreds of people trained in AI, and want to use their apprenticeship levy to pay for it, a structured programme makes sense.
+**What Maven can help with:** live online courses, one-day workshops and short introductory lessons.
 
-Multiverse has trained more than 40,000 learners and works with a third of the FTSE 100, including Citi, KPMG and Capita. Founder and CEO Euan Blair co-founded the business as WhiteHat in 2016 and was awarded an MBE in 2022 for services to education.
+**Best for:** people who want to teach themselves, and larger companies training a lot of people at once.
 
-**Why they're best in class**
+Training works best alongside a plan for where AI will be used. I've written about what happens without one in [your AI is a very expensive training pilot](https://codistudio.ai/resources/your-ai-is-a-very-expensive-training-pilot).
 
-* Its AI-Powered Productivity apprenticeship is fully levy-funded (£13,000 per learner).
-* 91% of its top 100 customers sign up again within a year.
-* Programmes run from everyday AI productivity through to building AI solutions.
+### 5. Best for cleaning up your data: Experian
 
-**Services offered**
+AI works from whatever you give it. If your CRM is full of duplicates, old email addresses and half-finished records, your agents will use all of it.
 
-* AI-Powered Productivity programme
-* AI Solutions Builder programme
-* Data and engineering programmes
-* Skills scans and coaching
-* Impact measurement
+You probably know [Experian](https://www.experian.co.uk/business/data-management/data-cleansing/) for credit scores, but it also helps businesses tidy up their customer data. It can find and correct errors in addresses, emails and phone numbers, spot duplicates and link records together, either as a one-off job or on a regular basis.
 
-**Worth knowing:** the AI-Powered Productivity programme runs for 13 months plus assessment, at about six to seven hours a week. It suits large employers more than smaller teams that need to upskill quickly.
+**What Experian can help with:** data cleansing, removing duplicates, and checking emails and phone numbers.
 
-## 5. Best for AI governance certification: BSI
+**Best for:** businesses with a large customer database that needs sorting out before AI starts using it.
 
-**Omkar Joshi: AI Governance Expert & Global Managing Director, AI and Digital Solutions at BSI** [bsigroup.com](https://www.bsigroup.com/en-GB/products-and-services/standards/iso-42001-ai-management-system/)
-
-As more customers, insurers and procurement teams ask how you govern your AI, certification is becoming a way to prove it. ISO/IEC 42001 is the international standard for managing AI responsibly, and BSI is the UK's national standards body.
-
-**Why they're best in class**
-
-* In November 2025, BSI became the world's first certification body accredited by UKAS to certify ISO/IEC 42001.
-* More than 100 organisations work with BSI on the certification, including Miro, one of the first software companies to achieve it.
-* In May 2026, BSI certified Accelleo, one of the first UK defence AI firms to gain the standard.
-
-**Services offered**
-
-* ISO/IEC 42001 certification
-* Pre-certification assessments
-* Foundation, implementation and lead auditor training
-* The standard itself
-
-**Worth knowing:** BSI audits and certifies, it doesn't help you get ready. Most businesses will want their AI use policy and governance in place first.
-
-## 6. Best for AI security testing: Mindgard
-
-**Dr Peter Garraghan: AI Security Expert & Founder and Chief Science Officer at Mindgard** [mindgard.ai](https://mindgard.ai)
-
-When an AI agent can talk to your customers or take actions in your systems, it becomes something attackers can target. AI security specialists test your AI the way an attacker would, before it goes live.
-
-Mindgard grew out of more than a decade of AI security research at Lancaster University, where founder Peter Garraghan is Professor of Computer Science. He has published more than 60 research papers.
-
-**Why they're best in class**
-
-* Raised a $30 million Series A in August 2026.
-* Has disclosed more than 150 vulnerabilities in popular AI applications.
-* Its testing is grounded in academic AI security research.
-
-**Services offered**
-
-* AI red teaming
-* Mapping your AI attack surface
-* Adaptive attack testing
-* Remediation guidance and retesting
-* Runtime protection
-* Governance and compliance reporting
-
-**Top tip from Codi Studio:** security testing matters most once AI faces your customers or acts on your behalf. For internal drafting and research tools, a clear AI use policy and the right settings come first.
-
-## 7. Best for public sector AI: Actonomy (Kainos)
-
-**Ruth McGuinness: Public Sector AI Expert & CEO of Actonomy** [kainos.com](https://www.kainos.com)
-
-Government and public sector bodies have their own rules on data, procurement and accountability, so they need AI partners who know them inside out.
-
-Kainos is a FTSE 250 technology company that launched Actonomy, its dedicated AI business, in September 2026, led by Ruth McGuinness, previously head of Kainos's AI practice.
-
-**Why they're best in class**
-
-* Wrote the UK government's implementation guide for the AI Cyber Security Code of Practice.
-* Has supported more than 60 million users across public sector projects, with clients including DWP and DVSA.
-* Built AI document comparison for HM Land Registry.
-
-**Services offered**
-
-* Digital advisory
-* Data and AI
-* The Actonomy AI platform
-* Workday AI agents and agent assurance
-
-## 8. Best for machine learning engineering: Fuzzy Labs
-
-**Matt Squire: MLOps Expert & CTO and Co-founder at Fuzzy Labs** [fuzzylabs.ai](https://www.fuzzylabs.ai)
-
-Some AI projects need custom machine learning models built, deployed and monitored, rather than tools you can buy off the shelf. That's specialist engineering work.
-
-Fuzzy Labs is a Manchester engineering firm working with clients including eBay, Arm and Microsoft, using open-source tools. CTO Matt Squire was previously a technical team lead at Disney Streaming Services.
-
-**Why they're best in class**
-
-* Built a prototype AI assistant for South Yorkshire Police to help prepare case files, running in the force's own cloud, with policing owning the intellectual property.
-* Open-source first, so you aren't locked into one vendor.
-* Publishes a free MLOps cookbook.
-
-**Services offered**
-
-* Building and productionising AI models
-* Open-source MLOps
-* Model deployment
-* Model monitoring
-
-**Worth knowing:** best for businesses that already have data scientists or engineers.
-
-## 9. Best for legal AI transformation: D2 Legal Technology
-
-**Akber Datoo: Legal AI Expert & Founder and CEO at D2 Legal Technology** [d2legaltech.com](https://www.d2legaltech.com)
-
-Law firms and legal teams face particular AI questions: client confidentiality, professional rules and contracts that can't be wrong. A sector specialist speaks that language.
-
-Founder Akber Datoo is ranked Band 1 for Legal Transformation Consulting by Chambers. D2 Legal Technology works with financial institutions, law firms and industry bodies including ISDA.
-
-**Why they're best in class**
-
-* Built the ISDA Master Agreement clause library.
-* Ranked by Chambers as a Top Ranked NewLaw firm, 2024 to 2026.
-* Appointed a Head of Law Firm Transformation in 2026 to lead AI readiness, governance and training for law firms.
-
-**Services offered**
-
-* Law firm AI training and governance
-* Technology selection
-* Data cleansing
-* Target operating model reviews
-* Contract lifecycle management
+You don't need perfect data to get started. Plenty of useful first agents work with the documents and emails you already have. Your roadmap should tell you when your data needs attention, and which data matters most.
 
 ## How to choose an AI implementation partner
 
-Start with what you're trying to change in the business, then match the specialist to the job:
+Start with the problem you're trying to solve, then match the partner to it. Whoever you speak to, I'd ask them these five questions:
 
-* **You want AI across the business, but don't know where to start:** a whole-business partner who will map your processes and build a roadmap.
-* **Your data is scattered across systems:** a data platform specialist.
-* **You run on Microsoft 365 and want Copilot:** a Microsoft partner.
-* **You need hundreds of people trained:** a structured training provider.
-* **Customers are asking how you govern AI:** a certification body.
-* **AI is about to face customers or act in your systems:** an AI security specialist.
-* **You're in a regulated sector:** a specialist who knows your rules.
+1. **How will you decide what to build first?** The answer should start with your business goals, before any tools are mentioned.
+2. **What wouldn't you automate?** A good partner will tell you where AI shouldn't be used.
+3. **Who owns what you build?** It should sit in your systems, and your team should know how to run it.
+4. **How will you keep our data safe?** Ask who can see what, and where a person has to approve the work.
+5. **How will we know it's worked?** Look for growth or money saved. Time saved only counts if you know what you'll do with it.
 
-Whoever you choose, ask them four questions:
+If somebody can't answer those in plain English, I'd keep looking.
 
-1. How will you decide what not to automate?
-2. Who in my team will own what you build?
-3. How will we measure it, beyond time saved?
-4. What happens when you leave?
+## Ready to find out where AI could help your business?
 
-**Top tip from Codi Studio:** measure AI in this order: growth first, money saved second, time last. An hour saved is worth nothing until something is done with it.
-
-## Getting AI right, with the right people
-
-There's no shortage of people offering AI help in the UK. The trick is matching the right specialist to the job.
-
-If you want AI working across your whole business, planned centrally, built with your people and measured against commercial outcomes, that's what we do at Codi Studio. If you need help with one specific part, like data, security or certification, the specialists above are some of the best in the country.
-
-**Ready to find where AI will add value in your business? [Book a call with Codi Studio](https://calendly.com/louise-read-codi-studio/30min).**
+codi studio is the AI partner that drives commercial value from AI. If you'd like to talk through where to start, [book a 30-minute call](https://calendly.com/louise-read-codi-studio/30min).
 
 ## FAQs
 
 ### What does an AI implementation partner do?
 
-An AI implementation partner helps a business put AI to work in how it actually runs. That usually means training the team, mapping processes, deciding where AI will add value, building automations and agents, and measuring the impact. Some specialists cover all of this; others focus on one part, such as data, security or training.
+An AI implementation partner helps you decide where AI belongs in your business, builds it with your team, puts guardrails in place, trains people to use it and measures the results.
 
-### How much does AI implementation cost in the UK?
+### What is the best AI implementation partner in the UK?
 
-It depends on the scope. A workshop for a leadership team is a short, contained piece of work. An ongoing implementation partnership is usually priced monthly, and large training programmes and enterprise data projects cost more again. A good partner will understand your business on a call before giving you a price.
+It depends on what you need. For AI across the whole business, we'd recommend codi studio. For one specific area, look for a specialist in AI governance, IT and cybersecurity, training or data quality.
 
-### Do I need an AI implementation partner, or can my team do it?
+### What's the difference between AI training and AI implementation?
 
-Your team can learn to use AI themselves. What's hard to do internally is redesigning how work flows across departments, because it needs someone with the time, an outside view and the authority of the leadership team behind them. That's where a partner helps.
+Training teaches people how to use AI tools. Implementation changes how the business works, by building AI into the way the work gets done. You need both, and the training is most useful when it's on the automations and agents your team will really use.
 
-### What should I ask before hiring an AI implementation partner?
+### Can we implement AI ourselves?
 
-Ask how they decide what not to automate, who in your team will own what's built, how they'll measure impact beyond time saved, and what happens when the engagement ends.
+Yes, and your team should be part of it either way. What's difficult to do from the inside is look across every department, decide what matters most and give it the time it needs. A partner can help you do that, and leave your team able to carry on without them.
 
-### What is ISO/IEC 42001?
+### How much does an AI implementation partner cost?
 
-ISO/IEC 42001 is the international standard for managing AI responsibly. Certification shows customers, insurers and regulators that a business has proper governance over how it uses AI. In the UK, BSI was the first certification body accredited by UKAS to certify it.
+It depends on the size of your business, how many departments are involved and whether you need a plan, a build or both. A good partner will want to understand your business before giving you a price.
+
+### Who should lead AI implementation in a business?
+
+The CEO and the leadership team. AI changes how every department works, so it needs somebody who can see across the whole business. IT has a big part to play, but it can't be left to IT alone.
