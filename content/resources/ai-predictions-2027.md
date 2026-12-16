@@ -86,7 +86,7 @@ As more businesses connect AI to their email and shared drives, this can't wait.
 
 This is the one I'd pay the most attention to. Some companies are steaming ahead with AI, while others are still deciding where to start. In 2027, I think that gap gets a lot harder to close.
 
-The reason is the AI flywheel. Marketers will know the idea. Happy customers bring in new customers, and every turn makes the next one easier. I think the same thing is about to happen to whole businesses with AI.
+The reason is the [AI flywheel](https://codistudio.ai/resources/what-is-an-ai-flywheel). Marketers will know the idea. Happy customers bring in new customers, and every turn makes the next one easier. I think the same thing is about to happen to whole businesses with AI.
 
 A company's biggest asset has always been its people and what they know. When they leave, that knowledge walks out of the door and goes to work for somebody else.
 
@@ -110,6 +110,8 @@ Please don't try to do all of this at once. Start small:
 2. **Pick one department.** Build one closed loop, with a goal you can measure and a person checking the work.
 3. **Decide what it needs to know.** Choose the data it needs, and check who has access to it.
 4. **Make feedback easy.** Every correction is a lesson your business gets to keep.
+
+If you'd like help getting started, here's [what an AI implementation consultant does](https://codistudio.ai/resources/ai-implementation-consultant).
 
 ## How codi studio helps
 

@@ -93,7 +93,13 @@ def md_to_html(md):
         if para:
             txt = ' '.join(para).strip()
             pic = re.fullmatch(r'!\[([^\]]*)\]\(([^)]+)\)', txt)
-            if pic:  # an image on its own line: ![alt text](/images/...)
+            if para[0].startswith('|') and len(para) > 2:  # a table: | a | b |, second row is the divider
+                rows = [[c.strip() for c in r.strip().strip('|').split('|')] for r in para]
+                head = ''.join(f'<th scope="col">{inline(c)}</th>' for c in rows[0])
+                trs = ''.join(f'<tr><th scope="row">{inline(r[0])}</th>' + ''.join(
+                    f'<td data-label="{esc(plain(h))}">{inline(c)}</td>' for h, c in zip(rows[0][1:], r[1:])) + '</tr>' for r in rows[2:])
+                out.append(f'<table><thead><tr>{head}</tr></thead><tbody>{trs}</tbody></table>')
+            elif pic:  # an image on its own line: ![alt text](/images/...)
                 out.append(f'<p><img src="{esc(pic.group(2))}" alt="{esc(pic.group(1))}" loading="lazy" '
                            f'style="display:block;width:100%;height:auto;border-radius:20px"></p>')
             elif txt.startswith('***') and txt.endswith('***'):
@@ -208,6 +214,11 @@ def replace_between(s, start, end, new):
 
 
 ARTICLE_CSS = """
+.prose table{width:100%;border-collapse:collapse;margin:0 0 32px;font-size:16px;line-height:1.55}
+.prose th,.prose td{text-align:left;vertical-align:top;padding:16px 16px 16px 0;border-bottom:1px solid rgba(228,204,255,0.25)}
+.prose thead th{color:#8DFFBE;font-weight:600;border-bottom:2px solid #35FF9A}
+.prose tbody th{color:#fff;font-weight:600;width:28%}
+@media(max-width:640px){.prose thead{display:none}.prose tr{display:block;padding:18px 0;border-bottom:1px solid rgba(228,204,255,0.25)}.prose tbody th,.prose td{display:block;width:auto;padding:0 0 10px;border:0}.prose tbody th{font-size:18px}.prose td::before{content:attr(data-label);display:block;color:#8DFFBE;font-size:14px;font-weight:600}}
 .article-wrap{max-width:760px;margin:0 auto;padding:0 32px;box-sizing:content-box}
 .prose{font-size:18px;line-height:1.75;color:#E9E2F7}
 .prose p{margin:0 0 22px}

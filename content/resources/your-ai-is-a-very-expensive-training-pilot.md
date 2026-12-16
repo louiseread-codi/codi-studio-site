@@ -60,6 +60,8 @@ We've been here before. Electricity came into factories in the 1880s, but there 
 The big shift only came when factories completely reorganised themselves. Each machine got its own electric motor, and the factory layout was redesigned around the new energy. After three decades of growing at less than 1% a year, productivity in US manufacturing grew at more than 5% a year between 1919 and 1929\. It took 40 years to get there.  
 History tells us we need to think through how to redesign the business around new innovations, and in this case, that's AI. Simply using AI to speed up a process is very limiting. That's the one thing I want businesses to think about over the next year, especially as AI gets cheaper to use.
 
+If you need help with that, here's [what an AI implementation consultant does](https://codistudio.ai/resources/ai-implementation-consultant).
+
 ### **2\. Point AI at what already drives revenue**
 
 Map the business and find where the money really comes from. Then use AI to scale that. If AI is pointed at growth, the business invests in it properly.

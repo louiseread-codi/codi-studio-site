@@ -1,9 +1,10 @@
 ---
-seo_title: What does an AI implementation consultant do? | codi studio
+seo_title: What does an AI implementation consultant do? UK guide
 title: What does an AI implementation consultant do? And how to choose the right one
 slug: ai-implementation-consultant
 topic: Implementation
 date: 2026-11-25
+updated: 2026-12-16
 order: 1
 card_title: What does an AI implementation consultant do?
 author: Louise Read, CEO, codi studio
@@ -15,6 +16,34 @@ image_background: indigo
 image_icon: layers
 ---
 
+## What does an AI implementation consultant do?
+
+An AI implementation consultant helps you redesign your whole business with AI and, crucially, find where it will have a commercial impact. They map out how the business works today, decide where AI will drive growth or save money, build it with your teams and measure whether it's working.
+
+An AI implementation consultant shouldn’t be confused with an AI coach or an AI expert. Those roles have very different outcomes.
+
+An AI coach teaches employees how to use existing tools.
+
+An AI expert builds automations and agents, but won’t necessarily tie them to commercial outcomes.
+
+An AI implementation consultant, on the other hand, combines an understanding of business and AI. They help senior executives map out their entire business, identify processes ripe for AI and build systems and processes around them, while making sure guardrails are in place for data protection, audit trails and human approval. Crucially, an AI implementation consultant makes sure anything that is built and implemented is aligned to a clear commercial goal, like growth or money saved.
+
+They support both the build and the implementation, rolling it out across the organisation and supporting employee enablement. They step in as an AI partner and own the entire process end to end with the CEO and the senior leadership team.
+
+AI consultant and strategist is now the second-fastest-growing job in the US, according to [LinkedIn’s Jobs on the Rise 2026 report](https://www.linkedin.com/pulse/linkedin-jobs-rise-2026-25-fastest-growing-roles-us-linkedin-news-dlb1c). That’s no surprise, given that businesses need to start making a return on their investment. But it’s important to know which skills you’re looking for.
+
+## AI implementation consultant, in-house hire, AI coach or advisory firm: which do you need?
+
+| Option | Best when | What you're left with |
+| :- | :- | :- |
+| AI implementation consultant | You want AI built into how the business runs | Automations and agents tied to growth or money saved, run by your own team |
+| In-house hire | There's enough work for a full-time role | A dedicated person, who can get pulled into internal politics |
+| AI coach | Your team needs to learn the tools you already have | A team that knows how to use AI |
+| AI expert | You already know what you want built | Automations and agents, which may not be tied to a commercial goal |
+| Large advisory firm | You're a large enterprise | Support that's priced for large enterprises |
+
+## Why businesses need AI implementation support to see a return on AI investment
+
 In 2026, we saw an influx of businesses “adopting AI”, or what they thought was adopting AI. These businesses bought AI licences and ran training to get their employees using AI.
 
 And yet, more than half of CEOs (56%) have seen no significant financial benefit from AI so far, according to [PwC’s 2026 Global CEO Survey](https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-2026-global-ceo-survey.html).
@@ -23,11 +52,9 @@ That gap is a significant opportunity for businesses that adopt AI the right way
 
 An AI implementation consultant’s job is to help business leaders redesign their business for the AI era, using AI to drive commercial opportunity: doubling down on automation to help you grow, or saving money with an AI workforce of agents doing the work.
 
-In this article, we'll explore what an AI implementation consultant does, how they differ from an AI coach or an AI expert, why redesigning for AI is now a leadership decision, how to measure AI, and how to choose the right AI implementation partner.
+In this article, we'll explore why redesigning for AI is now a leadership decision, how to measure AI, and how to choose the right AI implementation partner.
 
-## Why businesses need AI implementation support to see a return on AI investment
-
-Most businesses are seeing no return on the money they've invested in AI licences, training and upskilling. The reality is that a lot of what has been built has been employee-led, with AI pointed at low-value admin tasks like drafting emails, producing content or joining up data. All of which is valuable, but none of which moves the needle on the profit and loss. If that's all a business is doing, it's just a really expensive project, and you’re not transforming anything. (We wrote more about this in [Your AI is a very expensive training pilot](https://codistudio.ai/resources/your-ai-is-a-very-expensive-training-pilot).)
+Most businesses are seeing no return on the money they've invested in AI licences, training and upskilling. The reality is that a lot of what has been built has been employee-led, with AI pointed at admin tasks like drafting emails, producing content or joining up data. All of which is valuable, but none of which moves the needle on the profit and loss. If that's all a business is doing, it's just a really expensive project, and you’re not transforming anything. (We wrote more about this in [Your AI is a very expensive training pilot](https://codistudio.ai/resources/your-ai-is-a-very-expensive-training-pilot).)
 
 What businesses actually need to do is redesign their business with AI: centralising AI builds and deployment where they will add commercial value. That's something the CEO and the leadership team need to manage, and for many CEOs it's unfamiliar territory. [Gartner found](https://www.gartner.com/en/newsroom/press-releases/2026-10-20-gartner-says-44-percent-of-ceos-struggle-to-demonstrate-ai-financial-returns-as-technology-becomes-central-to-growth) that 44% of CEOs struggle to show financial returns from AI, yet 75% plan to increase their technology investment. [Anthropic's research](https://www.anthropic.com/research/working-with-ai), published in November 2026, found the highest-value uses of AI came from businesses that reorganised around it. When AI is simply handed to individuals, the gains stay in pockets, because individuals can't change the work beyond their own corner of the business.
 
@@ -42,22 +69,6 @@ Both are valid. Businesses that buy the licences and expect things to change rad
 
 An AI implementation consultant helps you decide which route fits your business, and then makes it happen.
 
-## What does an AI implementation consultant do?
-
-AI consultant and strategist is now the second-fastest-growing job in the US, according to [LinkedIn’s Jobs on the Rise 2026 report](https://www.linkedin.com/pulse/linkedin-jobs-rise-2026-25-fastest-growing-roles-us-linkedin-news-dlb1c). That’s no surprise, given that businesses need to start making a return on their investment. But it’s important to know which skills you’re looking for.
-
-An AI implementation consultant helps you redesign your whole business with AI and, crucially, find where it will have a commercial impact.
-
-An AI implementation consultant shouldn’t be confused with an AI coach or an AI expert. Those roles have very different outcomes.
-
-An AI coach teaches employees how to use existing tools.
-
-An AI expert builds automations and agents, but won’t necessarily tie them to commercial outcomes.
-
-An AI implementation consultant, on the other hand, combines an understanding of business and AI. They help senior executives map out their entire business, identify processes ripe for AI and build systems and processes around them, while making sure guardrails are in place for data protection, audit trails and human approval. Crucially, an AI implementation consultant makes sure anything that is built and implemented is aligned to a clear commercial goal, like growth or money saved.
-
-They support both the build and the implementation, rolling it out across the organisation and supporting employee enablement. They step in as an AI partner and own the entire process end to end with the CEO and the senior leadership team.
-
 ## Should you hire an AI implementation consultant or build AI in-house?
 
 Of course, you could hire your own AI implementation consultant in-house. But as we’ve shared, this is one of the fastest-growing roles on the market right now: they’re in demand, and they will command a high salary.
@@ -69,6 +80,18 @@ It can be really beneficial to bring in someone with an external perspective: so
 An AI implementation consultant should be able to break AI down into non-technical language for the CEO, the C-suite and the leadership team, and translate it into business outcomes, so your investment in AI has its own revenue line in your profit and loss.
 
 That said, the right AI implementation consultant will make sure it ends up in-house anyway: your team owns and runs everything that's built.
+
+## What is AI implementation consulting?
+
+AI implementation consulting is the work of getting AI into how your business runs, so it delivers a commercial outcome. AI implementation services usually cover five things:
+
+* **Mapping:** how each department works today, and where AI could drive growth or save money.
+* **Connecting:** your emails, documents, CRM and other systems, so AI has the context it needs.
+* **Building:** the automations and agents that do the work.
+* **Governance:** who can access what, and where a person has to approve the work.
+* **AI implementation support:** training your team, handing over and measuring the results.
+
+Some consultants build it for you and hand it over. At codi studio, we build it with your teams, so it stays theirs. We work with established UK businesses.
 
 ## What an AI implementation consultant does in practice
 
@@ -152,6 +175,10 @@ An AI implementation consultant helps you redesign your business for the AI era.
 ### What's the difference between an AI consultant and an AI implementation consultant?
 
 An AI consultant is a broad title. An AI coach teaches employees how to use AI, and an AI expert builds automations and agents, but won’t necessarily tie them to commercial outcomes. An AI implementation consultant combines an understanding of business and AI: they help you redesign the business, connect your business context, build with your teams, put guardrails in place, hand over to internal owners and measure the commercial outcome.
+
+### What's the difference between AI strategy consulting and AI implementation consulting?
+
+AI strategy consulting decides where AI should go in your business and what it should achieve. AI implementation consulting gets it built, gets your team using it and measures whether it's working. You need both. A strategy that nobody builds won't change your numbers, and building without one leaves you with lots of tools and no commercial goal.
 
 ### What is the difference between AI training and AI implementation?
 
