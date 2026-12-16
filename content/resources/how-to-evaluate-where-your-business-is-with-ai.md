@@ -124,6 +124,8 @@ You might not be a fully orchestrated business by the end of 2027, and that's fi
 
 That's when you start to see returns on AI, and it stops being a cost centre.
 
+If you're thinking about bringing someone in to help, read [how to choose an AI implementation consultant](https://codistudio.ai/resources/ai-implementation-consultant).
+
 ## **How to evaluate your AI level in under a minute**
 
 Ask yourself, and then ask your team:

@@ -111,6 +111,8 @@ Please don't try to do all of this at once. Start small:
 3. **Decide what it needs to know.** Choose the data it needs, and check who has access to it.
 4. **Make feedback easy.** Every correction is a lesson your business gets to keep.
 
+If you'd like help getting started, here's [what an AI implementation consultant does](https://codistudio.ai/resources/ai-implementation-consultant).
+
 ## How codi studio helps
 
 codi studio is the AI partner that drives commercial value from AI. Our [AI Opportunity Assessment](https://codistudio.ai/ai-assessment) shows you where AI could make or save you money, and gives you the roadmap to get there.
