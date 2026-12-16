@@ -86,7 +86,7 @@ As more businesses connect AI to their email and shared drives, this can't wait.
 
 This is the one I'd pay the most attention to. Some companies are steaming ahead with AI, while others are still deciding where to start. In 2027, I think that gap gets a lot harder to close.
 
-The reason is the AI flywheel. Marketers will know the idea. Happy customers bring in new customers, and every turn makes the next one easier. I think the same thing is about to happen to whole businesses with AI.
+The reason is the [AI flywheel](https://codistudio.ai/resources/what-is-an-ai-flywheel). Marketers will know the idea. Happy customers bring in new customers, and every turn makes the next one easier. I think the same thing is about to happen to whole businesses with AI.
 
 A company's biggest asset has always been its people and what they know. When they leave, that knowledge walks out of the door and goes to work for somebody else.
 
